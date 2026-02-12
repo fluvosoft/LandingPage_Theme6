@@ -31,15 +31,15 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "X",
-          url: "https://x.com/leo_mirand4",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -52,11 +52,11 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "X",
-          url: "https://x.com/leo_mirand4",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -69,11 +69,11 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -86,15 +86,15 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "X",
-          url: "https://x.com/leo_mirand4",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -107,7 +107,7 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -120,11 +120,11 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -137,15 +137,15 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "LinkedIn",
-          url: "https://www.linkedin.com/in/leopoldo-miranda/",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "Github",
-          url: "https://github.com/leoMirandaa",
+          url: "https://www.meshprojukti.cloud/",
         },
         {
           name: "X",
-          url: "https://x.com/leo_mirand4",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },
@@ -158,7 +158,7 @@ export const TeamSection = () => {
       socialNetworks: [
         {
           name: "X",
-          url: "https://x.com/leo_mirand4",
+          url: "https://www.meshprojukti.cloud/",
         },
       ],
     },

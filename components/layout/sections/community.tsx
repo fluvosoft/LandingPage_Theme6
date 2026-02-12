@@ -33,7 +33,7 @@ export const CommunitySection = () => {
 
             <CardFooter>
               <Button asChild>
-                <a href="https://discord.com/" target="_blank">
+                <a href="https://www.meshprojukti.cloud/" target="_blank">
                   Join Discord
                 </a>
               </Button>

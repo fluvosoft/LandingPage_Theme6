@@ -18,19 +18,19 @@ export const FooterSection = () => {
           <div className="flex flex-col gap-2">
             <h3 className="font-bold text-lg">Contact</h3>
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Github
               </Link>
             </div>
 
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Twitter
               </Link>
             </div>
 
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Instagram
               </Link>
             </div>
@@ -81,19 +81,19 @@ export const FooterSection = () => {
           <div className="flex flex-col gap-2">
             <h3 className="font-bold text-lg">Socials</h3>
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Twitch
               </Link>
             </div>
 
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Discord
               </Link>
             </div>
 
             <div>
-              <Link href="#" className="opacity-60 hover:opacity-100">
+              <Link href="https://www.meshprojukti.cloud/" className="opacity-60 hover:opacity-100">
                 Dribbble
               </Link>
             </div>
@@ -103,13 +103,13 @@ export const FooterSection = () => {
         <Separator className="my-6" />
         <section className="">
           <h3 className="">
-            &copy; 2024 Designed and developed by
+            &copy; 2026 Designed and developed by
             <Link
               target="_blank"
-              href="https://github.com/leoMirandaa"
+              href="https://www.meshprojukti.cloud/"
               className="text-primary transition-all border-primary hover:border-b-2 ml-1"
             >
-              Leo Miranda
+              Fluvo Soft
             </Link>
           </h3>
         </section>
